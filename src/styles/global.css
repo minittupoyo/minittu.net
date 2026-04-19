@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+@theme {
+    --default-font-family: "Geist Variable", "Noto Sans JP Variable", sans-serif;
+}

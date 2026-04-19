@@ -1,0 +1,19 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { Image } from 'astro:assets';
+import { Icon } from 'astro-icon/components';
+import profileIcon from "../assets/icon.webp";
+---
+
+<Layout>
+	<section class="flex flex-col items-center justify-center space-y-6 py-12">
+        <Image src={profileIcon} alt="みにっつ" class="h-48 w-48 object-cover rounded-full" />
+        <h1 class="text-5xl font-bold">みにっつ</h1>
+        <p class="text-slate-500">@minittupoyo</p>
+        <p class="text-slate-700 text-center text-base">みにっつです。<br>プログラミング擬きをしている無職です。</p>
+        <div class="flex flex-row items-center gap-4">
+            <a href="https://blog.minittu.net" class="flex flex-row items-center gap-2 text-xl font-medium py-2 px-6 rounded-full text-white bg-slate-900"><Icon name="tabler:article" />Blog</a>
+            <a href="https://github.com/minittupoyo" class="flex flex-row items-center gap-2 text-xl font-medium py-2 px-6 rounded-full text-white bg-slate-900"><Icon name="tabler:brand-github" />GitHub</a>
+        </div>
+    </section>
+</Layout>
