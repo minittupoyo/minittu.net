@@ -1,0 +1,7 @@
+[1;36m    /\_/ \_/\    [0m  [1;36mmimi@cloudflare-workers[0m
+[1;36m   /         \   [0m  -----------------------
+[1;36m   |  O   O  |   [0m  [1;32mProvider[0m: Cloudflare Pages / Workers
+[1;36m   |   ---   |   [0m  [1;32mLocation[0m: Cloudflare Global Network
+[1;36m   \         /   [0m  [1;32mFeatures[0m: Edge Delivery, Assets Only
+[1;36m    \_______/    [0m  [1;32mFormat[0m: text/plain
+EOF
