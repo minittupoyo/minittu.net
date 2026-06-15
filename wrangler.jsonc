@@ -1,0 +1,11 @@
+{
+    "$schema": "./node_modules/wrangler/config-schema.json",
+    "name": "minittu-site",
+    "assets": {
+        "directory": "./dist"
+    },
+    "route": {
+        "pattern": "minittu.net",
+        "custom_domain": true
+    }
+}
